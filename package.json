@@ -1,0 +1,28 @@
+{
+  "name": "todo-list-app",
+  "version": "1.0.0",
+  "description": "A comprehensive to-do list application with local storage, advanced filtering, and testing",
+  "main": "todo.js",
+  "scripts": {
+    "test": "node test-runner.js",
+    "serve": "python -m http.server 8000",
+    "start": "open index.html"
+  },
+  "keywords": [
+    "todo",
+    "task-management",
+    "local-storage",
+    "javascript",
+    "testing"
+  ],
+  "author": "hgx-11",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hgx-11/le.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hgx-11/le/issues"
+  },
+  "homepage": "https://github.com/hgx-11/le#readme"
+}
